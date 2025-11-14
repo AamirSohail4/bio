@@ -1,0 +1,18 @@
+@import url("https://fonts.googleapis.com/css2?family=ABeeZee:ital@0;1&display=swap");
+@import "tailwindcss";
+
+/* Custom Font */
+@theme {
+  --font-abeezee: "ABeeZee", sans-serif;
+}
+.box {
+  position: relative;
+  top: -234px;
+}
+@media (max-width: 1024px) {
+  .box {
+    position: relative;
+    top: -445px;
+    left: -32px;
+  }
+}

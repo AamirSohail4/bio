@@ -1,0 +1,156 @@
+[
+  {
+    "title": "LA - Ginkgo Bioworks - Lease-1-73.pdf",
+    "region": "East",
+    "market": "New York",
+    "entityName": "Example Entity",
+    "tenantName": "-",
+    "amendments": "3/5",
+    "executionDate": "-",
+    "createdBy": "Jane Doe",
+    "createdDate": "02/10/2025"
+  },
+  {
+    "title": "LA - XYZ Corp - Lease-1-74.pdf",
+    "region": "West",
+    "market": "Los Angeles",
+    "entityName": "XYZ Corporation",
+    "tenantName": "Tenant A",
+    "amendments": "1/2",
+    "executionDate": "03/12/2025",
+    "createdBy": "John Smith",
+    "createdDate": "02/15/2025"
+  },
+  {
+    "title": "DA - XYZ Corp - Lease-1-74.pdf",
+    "region": "West",
+    "market": " Angeles",
+    "entityName": "XYZ Corporation",
+    "tenantName": "Tenant A",
+    "amendments": "1/2",
+    "executionDate": "03/12/2025",
+    "createdBy": "John Smith",
+    "createdDate": "02/15/2025"
+  },
+  {
+    "title": "MA - XYZ Corp - Lease-1-74.pdf",
+    "region": "West",
+    "market": "Done",
+    "entityName": "Corporation",
+    "tenantName": "Tenant A",
+    "amendments": "1/2",
+    "executionDate": "03/12/2025",
+    "createdBy": " Smith",
+    "createdDate": "02/15/2025"
+  },
+  {
+    "title": "FA - XYZ Corp - Lease-1-74.pdf",
+    "region": "West",
+    "market": "Capton",
+    "entityName": "XYZ Corporation",
+    "tenantName": "Tenant A",
+    "amendments": "1/2",
+    "executionDate": "03/12/2025",
+    "createdBy": "solhut",
+    "createdDate": "02/15/2025"
+  },
+  {
+    "title": "EA - XYZ Corp - Lease-1-74.pdf",
+    "region": "West",
+    "market": "Londen",
+    "entityName": "XYZ Corporation",
+    "tenantName": "A",
+    "amendments": "1/2",
+    "executionDate": "03/12/2025",
+    "createdBy": "John Smith",
+    "createdDate": "02/15/2025"
+  },
+  {
+    "title": "LA - XYZ Corp - Lease-1-74.pdf",
+    "region": "West",
+    "market": "Los Angeles",
+    "entityName": "XYZ Corporation",
+    "tenantName": "Tenant A",
+    "amendments": "1/2",
+    "executionDate": "03/12/2025",
+    "createdBy": "John Smith",
+    "createdDate": "02/15/2025"
+  },
+  {
+    "title": "DA - XYZ Corp - Lease-1-74.pdf",
+    "region": "West",
+    "market": " Angeles",
+    "entityName": "XYZ Corporation",
+    "tenantName": "Tenant A",
+    "amendments": "1/2",
+    "executionDate": "03/12/2025",
+    "createdBy": "John Smith",
+    "createdDate": "02/15/2025"
+  },
+  {
+    "title": "MA - XYZ Corp - Lease-1-74.pdf",
+    "region": "West",
+    "market": "Done",
+    "entityName": "Corporation",
+    "tenantName": "Tenant A",
+    "amendments": "1/2",
+    "executionDate": "03/12/2025",
+    "createdBy": " Smith",
+    "createdDate": "02/15/2025"
+  },
+  {
+    "title": "FA - XYZ Corp - Lease-1-74.pdf",
+    "region": "West",
+    "market": "Capton",
+    "entityName": "XYZ Corporation",
+    "tenantName": "Tenant A",
+    "amendments": "1/2",
+    "executionDate": "03/12/2025",
+    "createdBy": "solhut",
+    "createdDate": "02/15/2025"
+  },
+  {
+    "title": "EA - XYZ Corp - Lease-1-74.pdf",
+    "region": "West",
+    "market": "Londen",
+    "entityName": "XYZ Corporation",
+    "tenantName": "A",
+    "amendments": "1/2",
+    "executionDate": "03/12/2025",
+    "createdBy": "John Smith",
+    "createdDate": "02/15/2025"
+  },
+  {
+    "title": "MA - XYZ Corp - Lease-1-74.pdf",
+    "region": "West",
+    "market": "Done",
+    "entityName": "Corporation",
+    "tenantName": "Tenant A",
+    "amendments": "1/2",
+    "executionDate": "03/12/2025",
+    "createdBy": " Smith",
+    "createdDate": "02/15/2025"
+  },
+  {
+    "title": "FA - XYZ Corp - Lease-1-74.pdf",
+    "region": "West",
+    "market": "Capton",
+    "entityName": "XYZ Corporation",
+    "tenantName": "Tenant A",
+    "amendments": "1/2",
+    "executionDate": "03/12/2025",
+    "createdBy": "solhut",
+    "createdDate": "02/15/2025"
+  },
+  {
+    "title": "EA - XYZ Corp - Lease-1-74.pdf",
+    "region": "West",
+    "market": "Londen",
+    "entityName": "XYZ Corporation",
+    "tenantName": "A",
+    "amendments": "1/2",
+    "executionDate": "03/12/2025",
+    "createdBy": "John Smith",
+    "createdDate": "02/15/2025"
+  }
+]
